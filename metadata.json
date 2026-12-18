@@ -1,0 +1,6 @@
+{
+  "name": "Pashto AI",
+  "description": "د پښتو ژبې، تاریخ، کلتور او ادب هوښیار ملګری - Comprehensive Pashto language, history, culture, literature and AI assistant platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
